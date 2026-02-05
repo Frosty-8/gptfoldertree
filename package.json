@@ -1,6 +1,7 @@
 {
   "name": "gpt-folder-tree",
   "displayName": "GPT Folder Tree",
+  "icon": "assets/icon.png",
   "description": "Instantly generate project folders and files from GPT-generated ASCII trees, reusable templates, or a hybrid of both — directly inside VS Code.",
   "version": "0.1.2",
   "publisher": "Frosty-8",
