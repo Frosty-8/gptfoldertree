@@ -1,11 +1,3 @@
-Perfect 👍
-Below is a **complete, polished, Marketplace-ready `README.md`** for **GPT Folder Tree**.
-
-👉 You can **copy-paste this entire content directly** and replace your current README.
-
----
-
-````md
 # GPT Folder Tree 🚀
 
 Create complete project structures in seconds — directly inside VS Code.
@@ -25,7 +17,6 @@ Example input:
 │   ├── main.py
 │   └── routes.py
 └── README.md
-````
 
 ---
 
