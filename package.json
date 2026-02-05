@@ -41,5 +41,19 @@
         "title": "Create Project from ASCII Tree (with Template)"
       }
     ]
+  },
+
+  "scripts": {
+    "build": "node esbuild.js --production",
+    "watch": "node esbuild.js --watch",
+    "vscode:prepublish": "npm run build"
+  },
+
+  "devDependencies": {
+    "@types/vscode": "^1.108.1",
+    "@types/node": "22.x",
+    "typescript": "^5.9.3",
+    "eslint": "^9.39.2",
+    "esbuild": "^0.27.2"
   }
 }
