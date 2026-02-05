@@ -17,6 +17,7 @@ Example input:
 │   ├── main.py
 │   └── routes.py
 └── README.md
+```
 
 ---
 
