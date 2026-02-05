@@ -1,0 +1,45 @@
+{
+  "name": "gpt-folder-tree",
+  "displayName": "GPT Folder Tree",
+  "description": "Instantly generate project folders and files from GPT-generated ASCII trees, reusable templates, or a hybrid of both — directly inside VS Code.",
+  "version": "0.1.2",
+  "publisher": "Frosty-8",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": ["Other"],
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Frosty-8/gpt-folder-tree"
+  },
+  "bugs": {
+    "url": "https://github.com/Frosty-8/gpt-folder-tree/issues"
+  },
+  "homepage": "https://github.com/Frosty-8/gpt-folder-tree",
+
+  "activationEvents": [
+    "onCommand:gpt-folder-tree.create",
+    "onCommand:gpt-folder-tree.createFromTemplate",
+    "onCommand:gpt-folder-tree.createHybrid"
+  ],
+
+  "main": "./dist/extension.js",
+
+  "contributes": {
+    "commands": [
+      {
+        "command": "gpt-folder-tree.create",
+        "title": "Create Project from ASCII Tree"
+      },
+      {
+        "command": "gpt-folder-tree.createFromTemplate",
+        "title": "Create Project from Template"
+      },
+      {
+        "command": "gpt-folder-tree.createHybrid",
+        "title": "Create Project from ASCII Tree (with Template)"
+      }
+    ]
+  }
+}
